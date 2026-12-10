@@ -38,6 +38,6 @@
     "@vscode/dwarf-debugging": "^0.0.2"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.9.2"
+    "@vscode/vsce": "^4.1.1"
   }
 }
